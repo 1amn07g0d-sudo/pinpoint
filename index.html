@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Opening PinPoint...</title>
+  <script>
+    window.location.replace('pinpoint://open' + window.location.search);
+  </script>
+</head>
+<body style="font-family:sans-serif;text-align:center;padding:40px;background:#FAF7F1;color:#16213E;">
+  <h2>Opening PinPoint...</h2>
+  <p>If PinPoint does not open automatically, tap the button below:</p>
+  <a id="openBtn" href="#" style="display:inline-block;padding:14px 24px;background:#5046C7;color:#fff;border-radius:12px;text-decoration:none;font-weight:bold;">
+    Open in PinPoint
+  </a>
+  <script>
+    document.getElementById('openBtn').href = 'pinpoint://open' + window.location.search;
+  </script>
+</body>
+</html>
